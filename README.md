@@ -19,9 +19,16 @@ I build practical software for mobile, desktop, and network operations, with a f
 - Clear documentation, reproducible setup, and meaningful tests.
 - Secure, maintainable software and thoughtful user experience.
 
-## Open-source direction
+## Featured open-source tools
 
-I am building a collection of independently useful tools and examples for developers and network operators. Public projects will include documentation and usage examples as they become ready.
+| Tool | Start here when you need to... |
+| --- | --- |
+| [PatchPilot](https://github.com/ahmedsaeed1-eng/patchpilot-mcp) | Review staged Git changes without reading unstaged edits. |
+| [LogLens](https://github.com/ahmedsaeed1-eng/loglens-mcp) | Condense build and test logs while preserving diagnostic line references. |
+| [HandoffPilot](https://github.com/ahmedsaeed1-eng/handoffpilot-mcp) | Package decisions, blockers, and pending work into a Markdown handoff. |
+| [SourceAtlas](https://github.com/ahmedsaeed1-eng/sourceatlas-mcp) | Organize supplied reference metadata, deduplicate records, and surface conflicts. |
+
+See [all public repositories](https://github.com/ahmedsaeed1-eng?tab=repositories) for installation instructions and examples.
 
 ---
 
